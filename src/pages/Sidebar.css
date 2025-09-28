@@ -1,0 +1,73 @@
+/* ======================================= */
+/* --- SIDEBAR STYLES (UserDashboard.jsx/Sidebar.js) --- */
+/* ======================================= */
+
+.sidebar {
+    width: 250px;
+    background-color: #2c3e50; /* Warna biru tua elegan */
+    color: #ecf0f1;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+    transition: transform 0.3s ease;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000; /* Pastikan di atas konten utama */
+}
+
+/* Judul Dashboard */
+.sidebar h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 0 15px;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+/* Menu Navigasi */
+.sidebar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li a {
+    display: block;
+    padding: 15px 20px;
+    color: #ecf0f1;
+    text-decoration: none;
+    border-left: 5px solid transparent;
+    transition: background-color 0.2s, border-left-color 0.2s;
+    font-weight: 500;
+}
+
+.sidebar-nav li a:hover {
+    background-color: #34495e; /* Sedikit lebih gelap saat hover */
+    color: #ffffff;
+    border-left-color: #3498db; /* Garis biru saat hover */
+}
+
+/* Menu Aktif */
+.sidebar-nav li a.active {
+    background-color: #3498db; /* Biru terang untuk menu aktif */
+    color: #ffffff;
+    border-left-color: #ffffff;
+    font-weight: 600;
+}
+
+/* --- RESPONSIVENESS (Mobile) --- */
+@media (max-width: 768px) {
+    .sidebar {
+        /* Pindahkan sidebar keluar dari pandangan secara default */
+        transform: translateX(-250px); 
+        height: 100%;
+        padding-top: 10px;
+    }
+    
+    /* Kelas yang ditambahkan saat tombol hamburger diklik */
+    .sidebar.open {
+        transform: translateX(0);
+    }
+}

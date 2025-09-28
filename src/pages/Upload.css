@@ -1,0 +1,173 @@
+/* ======================================= */
+/* --- UPLOAD PAGE STYLES (Upload.jsx) --- */
+/* ======================================= */
+
+.upload-container {
+    padding: 30px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.upload-container h2 {
+    font-weight: 700;
+    color: #343a40;
+    margin-bottom: 25px;
+}
+
+/* Kotak Utama Unggah */
+.upload-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+}
+
+/* Status Koneksi Socket */
+.connection-status {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.connection-status .badge {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Input File Kustom */
+.file-input-group {
+    margin-bottom: 20px;
+}
+
+.file-input-group label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 8px;
+}
+
+/* Gaya untuk input file agar lebih besar */
+.file-input-group input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 2px dashed #ced4da; /* Border dashed terlihat lebih modern */
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s;
+}
+
+.file-input-group input[type="file"]:hover {
+    border-color: #007bff;
+}
+
+/* Tombol Mulai Unggah */
+.btn-upload-start {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.btn-upload-start:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ======================================= */
+/* --- PROGRESS BAR & MESSAGES --- */
+/* ======================================= */
+
+.upload-progress-container {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #e9f5ff; /* Latar belakang untuk area progress */
+    border: 1px solid #cce5ff;
+}
+
+.progress-bar-label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #0056b3;
+}
+
+.progress {
+    height: 25px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background-color: #28a745; /* Warna hijau */
+    transition: width 0.4s ease;
+    font-weight: 600;
+}
+
+/* Pesan Error/Info */
+.upload-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.alert-warning-login {
+    background-color: #fff3cd;
+    color: #856404;
+    border-color: #ffeeba;
+    margin-top: 10px;
+}
+
+/* Link Kembali */
+.back-link {
+    display: block;
+    margin-top: 25px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.back-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* ======================================= */
+/* --- MEDIA QUERIES (Responsif) --- */
+/* ======================================= */
+
+@media (max-width: 768px) {
+    .upload-container {
+        padding: 20px 10px;
+    }
+    .upload-box {
+        padding: 20px;
+    }
+    .connection-status {
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    .btn-upload-start {
+        font-size: 16px;
+        padding: 10px;
+    }
+}

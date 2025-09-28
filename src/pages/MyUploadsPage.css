@@ -1,0 +1,247 @@
+/* ======================================= */
+/* --- GENERAL STYLES & CONTAINER --- */
+/* ======================================= */
+
+.my-uploads-container {
+    padding-top: 20px;
+    padding-bottom: 50px;
+    /* Mengatur lebar maksimum agar konten tidak terlalu lebar di layar besar */
+    max-width: 1400px; 
+}
+
+/* Header */
+.my-uploads-container h2 {
+    font-weight: 700;
+    color: #343a40; /* Warna gelap untuk judul */
+}
+
+/* Badge Koneksi Server */
+.my-uploads-container .badge {
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Card Unggah File Baru (Link ke UploadPage) */
+.upload-card {
+    background-color: #f8f9fa; /* Latar belakang abu-abu muda */
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+}
+
+.upload-card h5 {
+    color: #007bff; /* Warna primer */
+    font-weight: 600;
+}
+
+.upload-card .btn-success {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.upload-card .btn-success:hover {
+    background-color: #1e7e34;
+    border-color: #1c7430;
+}
+
+/* ======================================= */
+/* --- FILE GRID (Responsif) --- */
+/* ======================================= */
+
+.file-grid-container {
+    /* Gaps antar kolom dan baris */
+    --bs-gutter-x: 1rem;
+    --bs-gutter-y: 1rem;
+}
+
+.file-card {
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.file-card:hover {
+    /* Efek hover yang bagus */
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.file-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ======================================= */
+/* --- FILE ICON & THUMBNAIL --- */
+/* ======================================= */
+
+.file-icon-wrapper {
+    width: 100%;
+    height: 80px; /* Ketinggian tetap untuk ikon/thumbnail */
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    /* Pastikan icon berada di tengah */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.file-icon-large {
+    font-size: 40px;
+    color: #6c757d; /* Warna ikon default */
+}
+
+.file-thumbnail {
+    /* Agar gambar terlihat bagus sebagai thumbnail */
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+
+/* ======================================= */
+/* --- FILE DETAILS & BADGES --- */
+/* ======================================= */
+
+.file-name {
+    font-weight: 600;
+    color: #343a40;
+    white-space: nowrap; /* Mencegah nama file memisah */
+    overflow: hidden;
+    text-overflow: ellipsis; /* Tiga titik jika nama terlalu panjang */
+    line-height: 1.2;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+/* Badge Tipe File Kustom */
+.badge-foto {
+    background-color: #28a745 !important; /* Hijau untuk foto */
+}
+
+.badge-video {
+    background-color: #dc3545 !important; /* Merah untuk video */
+}
+
+.badge-dokumen {
+    background-color: #007bff !important; /* Biru untuk dokumen */
+}
+
+.file-details small {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #6c757d !important;
+}
+
+/* ======================================= */
+/* --- MODAL PRATINJAU KUSTOM --- */
+/* (Menggantikan style Bootstrap Modal) */
+/* ======================================= */
+
+.custom-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+    backdrop-filter: blur(5px);
+}
+
+.custom-modal-content {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 90%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.custom-modal-content .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.custom-modal-content .modal-header .btn-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+}
+
+.custom-modal-content .modal-body {
+    /* Memastikan gambar preview di tengah */
+    padding: 0;
+}
+
+.custom-modal-content .modal-footer {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+/* ======================================= */
+/* --- MEDIA QUERIES (Responsif) --- */
+/* ======================================= */
+
+/* Layar Ekstra Kecil/Mobile (Default: 2 kolom) */
+/* class .row-cols-2 sudah diatur di JSX */
+
+/* Layar Sedang (Tablet) - 3 kolom */
+@media (min-width: 576px) {
+    .file-grid-container {
+        /* class .row-cols-sm-3 sudah diatur di JSX */
+        --bs-gutter-x: 1.5rem;
+        --bs-gutter-y: 1.5rem;
+    }
+}
+
+/* Layar Besar (Desktop) - 4 kolom */
+@media (min-width: 768px) {
+    .file-grid-container {
+        /* class .row-cols-md-4 sudah diatur di JSX */
+    }
+    .file-card {
+        padding: 5px;
+    }
+    .file-name {
+        font-size: 14px;
+    }
+}
+
+/* Layar Ekstra Besar (Monitor) - 6 kolom */
+@media (min-width: 1200px) {
+    .file-grid-container {
+        /* class .row-cols-lg-6 sudah diatur di JSX */
+    }
+}
+
+/* Animasi Fade In untuk Modal */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}

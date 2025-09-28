@@ -1,0 +1,107 @@
+/* ======================================= */
+/* --- AUTHENTICATION STYLES (Login & Register) --- */
+/* ======================================= */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f7fa; 
+    padding: 20px;
+}
+
+.auth-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; 
+    transition: transform 0.3s ease-out;
+}
+
+.auth-card:hover {
+    transform: translateY(-2px);
+}
+
+.auth-card h2 {
+    font-weight: 700;
+    color: #2c3e50; /* Warna judul lebih gelap */
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form-group input:focus {
+    border-color: #3498db; /* Biru terang saat fokus */
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+    outline: none;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    background-color: #3498db; /* Biru terang */
+    border: none;
+    color: white;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #2980b9;
+}
+
+.auth-alert.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.auth-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+.auth-link a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Responsif Mobile */
+@media (max-width: 576px) {
+    .auth-container {
+        align-items: flex-start; 
+        padding-top: 50px;
+    }
+    .auth-card {
+        padding: 30px 20px;
+        box-shadow: none; 
+        border-radius: 0;
+        max-width: none;
+    }
+}
