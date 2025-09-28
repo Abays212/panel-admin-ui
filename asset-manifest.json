@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/panel-admin-ui/static/css/main.e71a766e.css",
+    "main.js": "/panel-admin-ui/static/js/main.0924fd07.js",
+    "static/js/453.5f21b8ba.chunk.js": "/panel-admin-ui/static/js/453.5f21b8ba.chunk.js",
+    "index.html": "/panel-admin-ui/index.html",
+    "main.e71a766e.css.map": "/panel-admin-ui/static/css/main.e71a766e.css.map",
+    "main.0924fd07.js.map": "/panel-admin-ui/static/js/main.0924fd07.js.map",
+    "453.5f21b8ba.chunk.js.map": "/panel-admin-ui/static/js/453.5f21b8ba.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e71a766e.css",
+    "static/js/main.0924fd07.js"
+  ]
+}
